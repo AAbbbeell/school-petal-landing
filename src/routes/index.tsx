@@ -1,26 +1,34 @@
 import { createFileRoute } from "@tanstack/react-router";
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import PainPoints from "@/components/PainPoints";
+import HowItWorks from "@/components/HowItWorks";
+import Features from "@/components/Features";
+import AiTutor from "@/components/AiTutor";
+import RoiSection from "@/components/RoiSection";
+import Pricing from "@/components/Pricing";
+import Testimonials from "@/components/Testimonials";
+import FinalCta from "@/components/FinalCta";
+import Footer from "@/components/Footer";
 
 export const Route = createFileRoute("/")({
-  component: Index,
+  component: LandingPage,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
+function LandingPage() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <Navbar />
+      <HeroSection />
+      <PainPoints />
+      <HowItWorks />
+      <Features />
+      <AiTutor />
+      <RoiSection />
+      <Pricing />
+      <Testimonials />
+      <FinalCta />
+      <Footer />
+    </>
   );
-}
-
-function Index() {
-  return <PlaceholderIndex />;
 }

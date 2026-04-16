@@ -29,14 +29,14 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "School Petal — Run Your Entire School From One Platform" },
+      { name: "description", content: "School Petal is a next-generation School ERP for Nigerian private schools. Manage fees, results, HR, e-learning, and more from one intelligent platform." },
+      { name: "author", content: "School Petal" },
+      { property: "og:title", content: "School Petal — Run Your Entire School From One Platform" },
+      { property: "og:description", content: "Connect admins, teachers, parents, and students. Automate fees, results, HR, and e-learning." },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:site", content: "@SchoolPetal" },
     ],
     links: [
       {
