@@ -16,6 +16,9 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        petal: "bg-petal text-petal-foreground shadow-lg hover:bg-petal/90 transition-all hover:shadow-xl hover:scale-[1.02]",
+        petalOutline: "border-2 border-petal text-petal bg-transparent hover:bg-petal/10 transition-all",
+        navyCta: "bg-navy text-navy-foreground shadow hover:bg-navy/90",
       },
       size: {
         default: "h-9 px-4 py-2",
