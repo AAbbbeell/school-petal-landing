@@ -9,9 +9,6 @@ export default function AiTutor() {
         <div className="grid items-center gap-12 lg:grid-cols-2">
           {/* Left — text */}
           <div>
-            <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-petal/20">
-              <BrainCircuit className="h-6 w-6 text-petal" />
-            </div>
             <h2 className="font-heading text-3xl font-bold sm:text-4xl">
               A Personal Tutor for Every Student
             </h2>
@@ -21,7 +18,12 @@ export default function AiTutor() {
               learners, and supports every subject on the Nigerian curriculum.
             </p>
             <ul className="mt-6 space-y-3 text-sm text-navy-foreground/80">
-              {["Adaptive difficulty levels", "Visual models & diagrams", "24/7 availability", "Works on low bandwidth"].map((t) => (
+              {[
+                "Adaptive difficulty levels",
+                "Visual models & diagrams",
+                "24/7 availability",
+                "Works on low bandwidth",
+              ].map((t) => (
                 <li key={t} className="flex items-center gap-3">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-petal/20 text-xs text-petal">
                     ✓

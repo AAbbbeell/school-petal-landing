@@ -7,7 +7,12 @@ const plans = [
     price: "₦1,000",
     unit: "/student/term",
     desc: "Perfect for small schools getting started with digital management.",
-    features: ["Up to 100 students", "Fee billing & receipts", "Basic student records", "Email support"],
+    features: [
+      "Up to 100 students",
+      "Fee billing & receipts",
+      "Basic student records",
+      "Email support",
+    ],
     highlighted: false,
   },
   {

@@ -24,14 +24,19 @@ export default function HeroSection() {
               <span className="text-petal">From One Intelligent Platform</span>
             </h1>
             <p className="mx-auto mt-6 max-w-xl text-lg text-muted-foreground lg:mx-0">
-              Connect admins, teachers, parents, and students on a single ecosystem.
-              Automate fees, results, HR, e-learning, and more — so you can focus on what matters.
+              Connect admins, teachers, parents, and students on a single ecosystem. Automate fees,
+              results, HR, e-learning, and more — so you can focus on what matters.
             </p>
             <div className="mt-8 flex flex-col items-center gap-4 sm:flex-row lg:justify-start">
               <Button variant="petal" size="lg" className="px-8 py-6 text-base" asChild>
                 <a href="#pricing">Start Free Trial</a>
               </Button>
-              <Button variant="petalOutline" size="lg" className="px-8 py-6 text-base gap-2" asChild>
+              <Button
+                variant="petalOutline"
+                size="lg"
+                className="px-8 py-6 text-base gap-2"
+                asChild
+              >
                 <a href="#ai-tutor">
                   <Play className="h-4 w-4" /> Watch Demo
                 </a>
@@ -41,12 +46,14 @@ export default function HeroSection() {
 
           {/* Right — hero image */}
           <div className="flex justify-center">
-            <img
-              src={heroImg}
-              alt="School Petal dashboard showing attendance, fee collection, and alerts"
-              className="w-full max-w-2xl drop-shadow-2xl"
-              loading="eager"
-            />
+            <div className="hero-dashboard-wrap">
+              <img
+                src={heroImg}
+                alt="School Petal dashboard showing attendance, fee collection, and alerts"
+                className="hero-dashboard-motion w-full max-w-2xl drop-shadow-2xl"
+                loading="eager"
+              />
+            </div>
           </div>
         </div>
 

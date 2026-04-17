@@ -30,12 +30,12 @@ function StatCard({ stat, visible }: { stat: (typeof stats)[0]; visible: boolean
   return (
     <div
       className={`rounded-2xl border p-6 text-center transition-all ${
-        stat.highlight
-          ? "border-petal bg-petal/5 shadow-lg"
-          : "border-border bg-card"
+        stat.highlight ? "border-petal bg-petal/5 shadow-lg" : "border-border bg-card"
       }`}
     >
-      <p className={`font-heading text-3xl font-extrabold ${stat.highlight ? "text-petal" : "text-foreground"}`}>
+      <p
+        className={`font-heading text-3xl font-extrabold ${stat.highlight ? "text-petal" : "text-foreground"}`}
+      >
         {stat.prefix}
         {count.toLocaleString()}
         {stat.suffix}
@@ -52,7 +52,12 @@ export default function RoiSection() {
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const obs = new IntersectionObserver(([e]) => { if (e.isIntersecting) setVisible(true); }, { threshold: 0.3 });
+    const obs = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) setVisible(true);
+      },
+      { threshold: 0.3 },
+    );
     obs.observe(el);
     return () => obs.disconnect();
   }, []);

@@ -1,4 +1,3 @@
-import { createFileRoute } from "@tanstack/react-router";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import PainPoints from "@/components/PainPoints";
@@ -11,23 +10,21 @@ import Testimonials from "@/components/Testimonials";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
 
-export const Route = createFileRoute("/")({
-  component: LandingPage,
-});
-
-function LandingPage() {
+export default function HomePage() {
   return (
     <>
       <Navbar />
-      <HeroSection />
-      <PainPoints />
-      <HowItWorks />
-      <Features />
-      <AiTutor />
-      <RoiSection />
-      <Pricing />
-      <Testimonials />
-      <FinalCta />
+      <main>
+        <HeroSection />
+        <PainPoints />
+        <HowItWorks />
+        <Features />
+        <AiTutor />
+        <RoiSection />
+        <Pricing />
+        <Testimonials />
+        <FinalCta />
+      </main>
       <Footer />
     </>
   );
