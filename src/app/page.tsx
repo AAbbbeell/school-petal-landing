@@ -9,6 +9,7 @@ import Pricing from "@/components/Pricing";
 import Testimonials from "@/components/Testimonials";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
+import ArticleSection from "@/components/ArticleSection";
 
 export default function Page() {
   return (
@@ -24,6 +25,8 @@ export default function Page() {
         <Pricing />
         <Testimonials />
         <FinalCta />
+        <ArticleSection />
+
       </main>
       <Footer />
     </>
