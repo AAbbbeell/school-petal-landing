@@ -77,7 +77,7 @@ export default function Features() {
 
   return (
     <section id="features" className="bg-surface py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <h2 className="font-heading text-3xl font-bold sm:text-4xl">
             Everything Your School Needs, Nothing It Doesn't

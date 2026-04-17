@@ -1,4 +1,6 @@
 import { CalendarDays, Clock3, User2, ArrowRight } from "lucide-react";
+import Link from "next/link";
+import { blogExamples } from "@/lib/blogExamples";
 
 type ArticleMedia = {
   src: string;
@@ -11,13 +13,6 @@ type ArticleBlock =
   | { type: "paragraph"; text: string }
   | { type: "image"; media: ArticleMedia }
   | { type: "list"; items: string[] };
-
-type ArticleExample = {
-  eyebrow: string;
-  title: string;
-  text: string;
-  image: ArticleMedia;
-};
 
 type Article = {
   category: string;
@@ -82,55 +77,9 @@ const article: Article = {
   ],
 };
 
-const articleExamples: ArticleExample[] = [
-  {
-    eyebrow: "Feature Story",
-    title: "How one school improved communication",
-    text:
-      "A story-driven layout that pairs a strong image with a short, readable summary and a clear action point.",
-    image: {
-      src: "/hero-dashboard.png",
-      alt: "School dashboard illustration",
-      caption: "Feature story card example.",
-    },
-  },
-  {
-    eyebrow: "Announcement",
-    title: "New term updates for parents",
-    text:
-      "Use a compact card to highlight a post, event, or update with one paragraph, one visual, and one key takeaway.",
-    image: {
-      src: "/ai-tutor-chat.png",
-      alt: "AI tutor chat illustration",
-      caption: "Announcement card example.",
-    },
-  },
-  {
-    eyebrow: "Case Study",
-    title: "What changed after digitizing operations",
-    text:
-      "A more editorial card that can preview a longer writeup with metrics, quotes, or supporting media.",
-    image: {
-      src: "/hero-dashboard.png",
-      alt: "Dashboard and metrics illustration",
-      caption: "Case study card example.",
-    },
-  },
-  {
-    eyebrow: "Announcement",
-    title: "New term updates for parents",
-    text:
-      "Use a compact card to highlight a post, event, or update with one paragraph, one visual, and one key takeaway.",
-    image: {
-      src: "/ai-tutor-chat.png",
-      alt: "AI tutor chat illustration",
-      caption: "Announcement card example.",
-    },
-  },
-];
-
 export default function ArticleSection() {
   const blocks: ArticleBlock[] = article.content;
+  const visibleExamples = blogExamples.slice(0, 3);
 
   return (
     <section className="bg-background py-20 sm:py-24">
@@ -269,15 +218,15 @@ export default function ArticleSection() {
           </div>
 
           <div className="flex flex-wrap gap-4">
-            {articleExamples.map((example) => (
+            {visibleExamples.map((example, index) => (
               <article
-                key={example.title}
+                key={`${example.title}-${index}`}
                 className="group w-full overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:basis-[calc(50%-0.5rem)] lg:basis-[calc(33.333%-0.75rem)]"
               >
                 <div className="relative">
                   <img
-                    src={example.image.src}
-                    alt={example.image.alt}
+                    src={example.image}
+                    alt={example.alt}
                     className="h-44 w-full object-cover transition-transform duration-500 group-hover:scale-[1.02] sm:h-52"
                     loading="lazy"
                   />
@@ -285,17 +234,14 @@ export default function ArticleSection() {
                 </div>
                 <div className="space-y-2.5 p-4 sm:p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.18em] text-petal/90">
-                    {example.eyebrow}
+                    {example.category}
                   </p>
                   <h4 className="font-heading text-lg font-semibold text-foreground">
                     {example.title}
                   </h4>
-                  <p className="text-sm leading-6 text-muted-foreground">{example.text}</p>
-                  {example.image.caption && (
-                    <p className="text-xs text-muted-foreground/90">{example.image.caption}</p>
-                  )}
+                  <p className="text-sm leading-6 text-muted-foreground">{example.excerpt}</p>
                   <a
-                    href="#"
+                    href={example.href}
                     className="inline-flex items-center gap-2 text-sm font-semibold text-petal transition-colors hover:text-petal/80"
                   >
                     Read full writeup
@@ -304,6 +250,16 @@ export default function ArticleSection() {
                 </div>
               </article>
             ))}
+          </div>
+
+          <div className="pt-2">
+            <Link
+              href="/blogs"
+              className="inline-flex items-center gap-2 rounded-full border border-petal/30 bg-petal/5 px-5 py-3 text-sm font-semibold text-petal transition-colors hover:border-petal/50 hover:bg-petal/10"
+            >
+              See more
+              <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </div>

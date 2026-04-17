@@ -10,6 +10,7 @@ import Testimonials from "@/components/Testimonials";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
 import ArticleSection from "@/components/ArticleSection";
+import Contact from "@/components/Contact";
 
 export default function Page() {
   return (
@@ -26,6 +27,7 @@ export default function Page() {
         <Testimonials />
         <FinalCta />
         <ArticleSection />
+        <Contact />
 
       </main>
       <Footer />
