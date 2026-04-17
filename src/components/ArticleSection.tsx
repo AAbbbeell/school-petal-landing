@@ -211,12 +211,12 @@ export default function ArticleSection() {
 
             {article.featuredQuote && (
               <blockquote className="rounded-3xl border border-petal/20 bg-petal/5 p-6 sm:p-8">
-                <p className="font-heading text-2xl leading-snug text-foreground">“{article.featuredQuote.text}”</p>
-                {article.featuredQuote.author && (
-                  <footer className="mt-4 text-sm font-medium text-muted-foreground">
-                    — {article.featuredQuote.author}
-                  </footer>
-                )}
+                    <p className="font-heading text-2xl leading-snug text-foreground">“{article.featuredQuote.text}”</p>
+                    {article.featuredQuote.author && (
+                    <footer className="mt-4 text-sm font-medium text-muted-foreground">
+                        — {article.featuredQuote.author}
+                    </footer>
+                    )}
               </blockquote>
             )}
 
@@ -257,7 +257,10 @@ export default function ArticleSection() {
           </aside>
         </div>
 
-        <div className="mx-auto mt-16 max-w-7xl space-y-5">
+      </div>
+
+      <div className="mx-auto mt-16 max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="space-y-5">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-petal">Examples</p>
             <h3 className="mt-2 font-heading text-2xl font-semibold text-foreground">
@@ -268,38 +271,26 @@ export default function ArticleSection() {
           <div className="flex flex-wrap gap-4">
             {articleExamples.map((example, index) => (
               <article
-                key={example.title}
-                className={`group w-full overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg ${
-                  index === 0
-                    ? "md:basis-[calc(50%-0.5rem)] lg:basis-[calc(40%-0.5rem)]"
-                    : "md:basis-[calc(50%-0.5rem)] lg:basis-[calc(30%-0.5rem)]"
-                }`}
+                key={`${example.title}-${index}`}
+                className="group w-full overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:basis-[calc(50%-0.5rem)] lg:basis-[calc(33.333%-0.75rem)]"
               >
                 <div className="relative">
                   <img
                     src={example.image.src}
                     alt={example.image.alt}
-                    className={`w-full object-cover transition-transform duration-500 group-hover:scale-[1.02] ${
-                      index === 0 ? "h-52 sm:h-60" : "h-40 sm:h-48"
-                    }`}
+                    className="h-48 w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                     loading="lazy"
                   />
                   <div className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-black/30 to-transparent" />
                 </div>
-                <div className={`space-y-2.5 ${index === 0 ? "p-5 sm:p-6" : "p-4 sm:p-5"}`}>
+                <div className="space-y-2.5 p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.18em] text-petal/90">
                     {example.eyebrow}
                   </p>
-                  <h4
-                    className={`font-heading font-semibold text-foreground ${
-                      index === 0 ? "text-xl sm:text-2xl" : "text-lg"
-                    }`}
-                  >
+                  <h4 className="font-heading text-xl font-semibold text-foreground">
                     {example.title}
                   </h4>
-                  <p className={`leading-6 text-muted-foreground ${index === 0 ? "text-sm" : "text-sm"}`}>
-                    {example.text}
-                  </p>
+                  <p className="text-sm leading-6 text-muted-foreground">{example.text}</p>
                   {example.image.caption && (
                     <p className="text-xs text-muted-foreground/90">{example.image.caption}</p>
                   )}
