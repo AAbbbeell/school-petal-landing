@@ -269,25 +269,25 @@ export default function ArticleSection() {
           </div>
 
           <div className="flex flex-wrap gap-4">
-            {articleExamples.map((example, index) => (
+            {articleExamples.map((example) => (
               <article
-                key={`${example.title}-${index}`}
+                key={example.title}
                 className="group w-full overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg md:basis-[calc(50%-0.5rem)] lg:basis-[calc(33.333%-0.75rem)]"
               >
                 <div className="relative">
                   <img
                     src={example.image.src}
                     alt={example.image.alt}
-                    className="h-48 w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                    className="h-44 w-full object-cover transition-transform duration-500 group-hover:scale-[1.02] sm:h-52"
                     loading="lazy"
                   />
                   <div className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-black/30 to-transparent" />
                 </div>
-                <div className="space-y-2.5 p-5">
+                <div className="space-y-2.5 p-4 sm:p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.18em] text-petal/90">
                     {example.eyebrow}
                   </p>
-                  <h4 className="font-heading text-xl font-semibold text-foreground">
+                  <h4 className="font-heading text-lg font-semibold text-foreground">
                     {example.title}
                   </h4>
                   <p className="text-sm leading-6 text-muted-foreground">{example.text}</p>
