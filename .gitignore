@@ -12,6 +12,27 @@ dist
 dist-ssr
 *.local
 
+# Next.js build output
+.next/
+out/
+
+# Turbopack / Turbo cache
+.turbo/
+
+# Test and coverage output
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Deployment platform metadata
+.vercel/
+
 # Wrangler / Cloudflare
 .wrangler/
 .dev.vars

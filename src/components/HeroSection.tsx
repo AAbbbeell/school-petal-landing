@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { Play, School, Clock, Globe, Shield } from "lucide-react";
-import heroImg from "@/assets/hero-dashboard.png";
 
 const badges = [
   { icon: School, text: "400+ Schools Onboarded" },
@@ -48,7 +47,7 @@ export default function HeroSection() {
           <div className="flex justify-center">
             <div className="hero-dashboard-wrap">
               <img
-                src={heroImg}
+                src="/hero-dashboard.png"
                 alt="School Petal dashboard showing attendance, fee collection, and alerts"
                 className="hero-dashboard-motion w-full max-w-2xl drop-shadow-2xl"
                 loading="eager"

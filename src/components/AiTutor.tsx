@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { BrainCircuit } from "lucide-react";
-import aiTutorImg from "@/assets/ai-tutor-chat.png";
 
 export default function AiTutor() {
   return (
@@ -42,7 +41,7 @@ export default function AiTutor() {
           {/* Right — image */}
           <div className="flex justify-center">
             <img
-              src={aiTutorImg}
+              src="/ai-tutor-chat.png"
               alt="AI Tutor chat interface showing adaptive learning conversation"
               className="w-full max-w-sm drop-shadow-2xl"
               loading="lazy"

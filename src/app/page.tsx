@@ -10,7 +10,7 @@ import Testimonials from "@/components/Testimonials";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
 
-export default function HomePage() {
+export default function Page() {
   return (
     <>
       <Navbar />
