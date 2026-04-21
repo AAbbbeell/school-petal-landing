@@ -5,9 +5,9 @@ import { Button } from "@/components/ui/button";
 import { Menu, X, Flower2 } from "lucide-react";
 
 const navLinks = [
-  { label: "Home", href: "#" },
-  { label: "Features", href: "#features" },
-  { label: "Pricing", href: "#pricing" },
+  { label: "Home", href: "/" },
+  { label: "Features", href: "/#features" },
+  { label: "Pricing", href: "/#pricing" },
   { label: "Blog", href: "/blogs" },
   { label: "Contact", href: "/#contact" },
 ];
@@ -29,7 +29,7 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <a href="#" className="flex items-center gap-2">
+        <a href="/" className="flex items-center gap-2">
           <Flower2 className="h-7 w-7 text-petal" />
           <span className="font-heading text-xl font-bold text-navy">
             School <span className="text-petal">Petal</span>
@@ -50,10 +50,10 @@ export default function Navbar() {
 
         <div className="hidden items-center gap-3 md:flex">
           <Button variant="petalOutline" size="sm" asChild>
-            <a href="#login">Login</a>
+            <a href="/login">Login</a>
           </Button>
           <Button variant="petal" size="sm" asChild>
-            <a href="#signup">Sign Up</a>
+            <a href="/signup">Sign Up</a>
           </Button>
         </div>
 
@@ -80,10 +80,10 @@ export default function Navbar() {
           ))}
           <div className="mt-4 grid grid-cols-2 gap-3">
             <Button variant="petalOutline" className="w-full" asChild>
-              <a href="#login">Login</a>
+              <a href="/login">Login</a>
             </Button>
             <Button variant="petal" className="w-full" asChild>
-              <a href="#signup">Sign Up</a>
+              <a href="/signup">Sign Up</a>
             </Button>
           </div>
         </div>
