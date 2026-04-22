@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   LayoutDashboard,
   GraduationCap,
@@ -11,10 +11,12 @@ import {
   ShoppingCart,
   Users,
 } from "lucide-react";
+import { FEATURE_ANCHORS } from "@/lib/featureAnchors";
 
 const features = [
   {
     icon: LayoutDashboard,
+    anchorId: FEATURE_ANCHORS.adminDashboard,
     label: "Admin Dashboard",
     title: "Real-Time Institutional Intelligence",
     desc: "Bird's-eye view of every metric that matters — enrollment, revenue, attendance, and staff performance on one elegant screen.",
@@ -22,6 +24,7 @@ const features = [
   },
   {
     icon: GraduationCap,
+    anchorId: FEATURE_ANCHORS.studentManagement,
     label: "Student Management",
     title: "360-Degree Learner Profiles",
     desc: "From admission to graduation, every student's academic journey in one comprehensive profile.",
@@ -29,6 +32,7 @@ const features = [
   },
   {
     icon: Wallet,
+    anchorId: FEATURE_ANCHORS.feeFinance,
     label: "Fee & Finance",
     title: "Automated Revenue Cycle",
     desc: "Collect fees via bank transfer, card, or USSD. Auto-reconcile, track debtors, and generate financial reports.",
@@ -36,6 +40,7 @@ const features = [
   },
   {
     icon: BookOpen,
+    anchorId: FEATURE_ANCHORS.eLearningAi,
     label: "E-Learning & AI",
     title: "Borderless Learning",
     desc: "Upload lessons, assign homework, and let our AI tutor give each student personalised support.",
@@ -43,6 +48,7 @@ const features = [
   },
   {
     icon: BarChart3,
+    anchorId: FEATURE_ANCHORS.examsResults,
     label: "Exams & Results",
     title: "Zero-Error Processing",
     desc: "Configure grading, compute results automatically, and let parents buy scratch-card PINs to view.",
@@ -50,6 +56,7 @@ const features = [
   },
   {
     icon: Briefcase,
+    anchorId: FEATURE_ANCHORS.hrPayroll,
     label: "HR & Payroll",
     title: "Labour Act Compliant",
     desc: "Manage staff records, generate payslips, compute PAYE and pension deductions automatically.",
@@ -57,6 +64,7 @@ const features = [
   },
   {
     icon: ShoppingCart,
+    anchorId: FEATURE_ANCHORS.stockPos,
     label: "Stock & POS",
     title: "School Commerce Simplified",
     desc: "Run your canteen, bookstore, and uniform shop with integrated POS and biometric payments.",
@@ -64,6 +72,7 @@ const features = [
   },
   {
     icon: Users,
+    anchorId: FEATURE_ANCHORS.parentPortal,
     label: "Parent Portal",
     title: "Mobile-First, Real-Time",
     desc: "Parents see grades, attendance, fees, and announcements instantly on their phones.",
@@ -75,8 +84,28 @@ export default function Features() {
   const [active, setActive] = useState(0);
   const current = features[active];
 
+  useEffect(() => {
+    const syncTabFromHash = () => {
+      const hash = window.location.hash.replace("#", "");
+      const index = features.findIndex((feature) => feature.anchorId === hash);
+
+      if (index >= 0) {
+        setActive(index);
+
+        // Always align viewport to the section start for better context.
+        const featureSection = document.getElementById("features");
+        featureSection?.scrollIntoView({ block: "start" });
+      }
+    };
+
+    syncTabFromHash();
+    window.addEventListener("hashchange", syncTabFromHash);
+
+    return () => window.removeEventListener("hashchange", syncTabFromHash);
+  }, []);
+
   return (
-    <section id="features" className="bg-surface py-20">
+    <section id="features" className="scroll-mt-5 bg-surface py-20">
       <div className="mx-auto max-w-8xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <h2 className="font-heading text-3xl font-bold sm:text-4xl">
@@ -92,6 +121,7 @@ export default function Features() {
           {features.map((f, i) => (
             <button
               key={f.label}
+              id={f.anchorId}
               onClick={() => setActive(i)}
               className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition-all ${
                 i === active
