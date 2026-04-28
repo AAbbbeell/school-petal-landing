@@ -21,6 +21,8 @@ const features = [
     title: "Real-Time Institutional Intelligence",
     desc: "Bird's-eye view of every metric that matters — enrollment, revenue, attendance, and staff performance on one elegant screen.",
     bullets: ["Live analytics widgets", "Custom report builder", "Role-based access control"],
+    image: "/feature-illustrations/admin-dashboard.svg",
+    imageAlt: "Admin dashboard illustration with analytics widgets and charts",
   },
   {
     icon: GraduationCap,
@@ -29,6 +31,8 @@ const features = [
     title: "360-Degree Learner Profiles",
     desc: "From admission to graduation, every student's academic journey in one comprehensive profile.",
     bullets: ["Admission workflow", "Class & section management", "Behavioural tracking"],
+    image: "/feature-illustrations/student-management.svg",
+    imageAlt: "Student profile illustration with attendance and progress cards",
   },
   {
     icon: Wallet,
@@ -37,6 +41,8 @@ const features = [
     title: "Automated Revenue Cycle",
     desc: "Collect fees via bank transfer, card, or USSD. Auto-reconcile, track debtors, and generate financial reports.",
     bullets: ["Multi-channel payments", "Debtors report & reminders", "Budgeting & vouchers"],
+    image: "/feature-illustrations/fee-finance.svg",
+    imageAlt: "Finance dashboard illustration with payments and revenue cards",
   },
   {
     icon: BookOpen,
@@ -45,6 +51,8 @@ const features = [
     title: "Borderless Learning",
     desc: "Upload lessons, assign homework, and let our AI tutor give each student personalised support.",
     bullets: ["CBT exams", "Video lessons", "AI-powered adaptive tutor"],
+    image: "/feature-illustrations/e-learning-ai.svg",
+    imageAlt: "E-learning screen illustration with AI tutor chat bubbles",
   },
   {
     icon: BarChart3,
@@ -53,6 +61,8 @@ const features = [
     title: "Zero-Error Processing",
     desc: "Configure grading, compute results automatically, and let parents buy scratch-card PINs to view.",
     bullets: ["Broadsheet generation", "PIN-based result checking", "WAEC/NECO grade mapping"],
+    image: "/feature-illustrations/exams-results.svg",
+    imageAlt: "Results processing illustration with score chart and grading sheet",
   },
   {
     icon: Briefcase,
@@ -61,6 +71,8 @@ const features = [
     title: "Labour Act Compliant",
     desc: "Manage staff records, generate payslips, compute PAYE and pension deductions automatically.",
     bullets: ["Leave management", "Payslip generation", "Tax & pension compliance"],
+    image: "/feature-illustrations/hr-payroll.svg",
+    imageAlt: "HR payroll illustration with staff cards and salary dashboard",
   },
   {
     icon: ShoppingCart,
@@ -69,6 +81,8 @@ const features = [
     title: "School Commerce Simplified",
     desc: "Run your canteen, bookstore, and uniform shop with integrated POS and biometric payments.",
     bullets: ["Inventory tracking", "Biometric wallet", "Sales analytics"],
+    image: "/feature-illustrations/stock-pos.svg",
+    imageAlt: "Point of sale illustration with inventory and sales panels",
   },
   {
     icon: Users,
@@ -77,6 +91,8 @@ const features = [
     title: "Mobile-First, Real-Time",
     desc: "Parents see grades, attendance, fees, and announcements instantly on their phones.",
     bullets: ["Push notifications", "Fee payment from app", "Direct messaging to teachers"],
+    image: "/feature-illustrations/parent-portal.svg",
+    imageAlt: "Parent portal illustration shown on a mobile screen",
   },
 ];
 
@@ -155,8 +171,13 @@ export default function Features() {
                 ))}
               </ul>
             </div>
-            <div className="flex items-center justify-center rounded-2xl bg-surface p-8">
-              <current.icon className="h-32 w-32 text-petal/20" />
+            <div className="flex items-center justify-center rounded-2xl bg-surface p-6 sm:p-8">
+              <img
+                src={current.image}
+                alt={current.imageAlt}
+                className="w-full max-w-xl rounded-2xl object-contain shadow-lg"
+                loading="lazy"
+              />
             </div>
           </div>
         </div>
