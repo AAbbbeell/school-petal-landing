@@ -1,3 +1,6 @@
+"use client";
+
+import { DotLottieReact } from "@lottiefiles/dotlottie-react";
 import { Button } from "@/components/ui/button";
 import { Play, School, Clock, Globe, Shield } from "lucide-react";
 
@@ -46,11 +49,13 @@ export default function HeroSection() {
           {/* Right — hero image */}
           <div className="flex justify-center">
             <div className="hero-dashboard-wrap">
-              <img
-                src="/hero-dashboard.png"
-                alt="School Petal dashboard showing attendance, fee collection, and alerts"
-                className="hero-dashboard-motion w-full max-w-2xl drop-shadow-2xl"
-                loading="eager"
+              <DotLottieReact
+                src="https://lottie.host/f0111686-0d97-4039-971b-74efbff7d647/1lJfC7XvPC.lottie"
+                loop
+                autoplay
+                className="hero-dashboard-motion w-full max-w-6xl drop-shadow-2xl"
+                style={{ width: "100%", height: "100%" }}
+                aria-label="School Petal animated dashboard preview"
               />
             </div>
           </div>

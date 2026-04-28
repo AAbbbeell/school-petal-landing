@@ -1,3 +1,6 @@
+"use client";
+
+import { DotLottieReact } from "@lottiefiles/dotlottie-react";
 import { Button } from "@/components/ui/button";
 import { BrainCircuit } from "lucide-react";
 
@@ -40,11 +43,13 @@ export default function AiTutor() {
 
           {/* Right — image */}
           <div className="flex justify-center">
-            <img
-              src="/ai-tutor-chat.png"
-              alt="AI Tutor chat interface showing adaptive learning conversation"
-              className="w-full max-w-sm drop-shadow-2xl"
-              loading="lazy"
+            <DotLottieReact
+              src="https://lottie.host/ca36cdf6-657a-4617-8f07-2d40566650d9/F01qeCRMpR.lottie"
+              loop
+              autoplay
+              className="w-full max-w-lg drop-shadow-2xl"
+              style={{ width: "100%", height: "100%" }}
+              aria-label="AI Tutor chat interface animation"
             />
           </div>
         </div>
