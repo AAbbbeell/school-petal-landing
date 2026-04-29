@@ -47,8 +47,8 @@ export default function AiTutor() {
               src="https://lottie.host/ca36cdf6-657a-4617-8f07-2d40566650d9/F01qeCRMpR.lottie"
               loop
               autoplay
-              className="w-full max-w-lg drop-shadow-2xl"
-              style={{ width: "100%", height: "100%" }}
+              className="w-full drop-shadow-2xl"
+              style={{ width: "90%", height: "90%", maxWidth: "1500px", maxHeight: "1500px" }}
               aria-label="AI Tutor chat interface animation"
             />
           </div>

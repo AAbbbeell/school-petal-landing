@@ -48,12 +48,12 @@ export default function HeroSection() {
 
           {/* Right — hero image */}
           <div className="flex justify-center">
-            <div className="hero-dashboard-wrap">
+            <div className="hero-dashboard-wrap" style={{ width: "90%", height: "90%", maxWidth: "1000px", maxHeight: "1000px" }}>
               <DotLottieReact
                 src="https://lottie.host/f0111686-0d97-4039-971b-74efbff7d647/1lJfC7XvPC.lottie"
                 loop
                 autoplay
-                className="hero-dashboard-motion w-full max-w-6xl drop-shadow-2xl"
+                className="hero-dashboard-motion w-full h-full drop-shadow-2xl"
                 style={{ width: "100%", height: "100%" }}
                 aria-label="School Petal animated dashboard preview"
               />
