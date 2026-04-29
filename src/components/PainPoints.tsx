@@ -37,10 +37,10 @@ export default function PainPoints() {
           {pains.map((p) => (
             <div
               key={p.title}
-              className="group rounded-2xl border border-destructive/20 bg-card p-6 transition-all hover:border-destructive/40 hover:shadow-md"
+              className="group rounded-2xl border border-petal/20 bg-card p-6 transition-all hover:border-petal/40 hover:shadow-md"
             >
-              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-destructive/10">
-                <p.icon className="h-6 w-6 text-destructive" />
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-petal/10">
+                <p.icon className="h-6 w-6 text-petal" />
               </div>
               <h3 className="font-heading text-lg font-semibold">{p.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{p.desc}</p>

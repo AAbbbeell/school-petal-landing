@@ -11,6 +11,7 @@ import {
   ShoppingCart,
   Users,
 } from "lucide-react";
+import { motion } from "framer-motion";
 import { FEATURE_ANCHORS } from "@/lib/featureAnchors";
 
 const features = [
@@ -139,11 +140,10 @@ export default function Features() {
               key={f.label}
               id={f.anchorId}
               onClick={() => setActive(i)}
-              className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition-all ${
-                i === active
+              className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition-all ${i === active
                   ? "bg-navy text-navy-foreground shadow-md"
                   : "bg-card text-muted-foreground hover:bg-muted"
-              }`}
+                }`}
             >
               <f.icon className="h-4 w-4" />
               <span className="hidden sm:inline">{f.label}</span>
@@ -151,8 +151,14 @@ export default function Features() {
           ))}
         </div>
 
-        {/* Active feature detail */}
-        <div className="mt-10 rounded-3xl border border-border bg-card p-8 shadow-sm sm:p-12">
+        {/* Active feature detail with scroll animation */}
+        <motion.div
+          key={active}
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
+          className="mt-10 rounded-3xl border border-border bg-card p-8 shadow-sm sm:p-12"
+        >
           <div className="grid items-center gap-8 lg:grid-cols-2">
             <div>
               <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-petal/10">
@@ -171,16 +177,21 @@ export default function Features() {
                 ))}
               </ul>
             </div>
-            <div className="flex items-center justify-center rounded-2xl bg-surface p-6 sm:p-8">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.7, ease: "easeOut" }}
+              className="flex items-center justify-center p-6 sm:p-8"
+            >
               <img
                 src={current.image}
                 alt={current.imageAlt}
-                className="w-full max-w-xl rounded-2xl object-contain shadow-lg"
+                className="w-full max-w-4xl rounded-2xl object-contain shadow-lg"
                 loading="lazy"
               />
-            </div>
+            </motion.div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

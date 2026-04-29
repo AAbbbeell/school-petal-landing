@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Fee and finance illustration</title>
+  <desc id="desc">A finance dashboard with payment cards, currency, and graphs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5fbf8"/>
+      <stop offset="100%" stop-color="#f1f5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="36" fill="url(#bg)"/>
+  <rect x="64" y="52" width="672" height="416" rx="28" fill="#ffffff" stroke="#dfe8f7"/>
+  <rect x="96" y="88" width="256" height="136" rx="26" fill="#12203f"/>
+  <text x="130" y="143" font-family="Arial, sans-serif" font-size="28" fill="#ffffff">₦</text>
+  <rect x="130" y="160" width="130" height="14" rx="7" fill="#dbe5ff"/>
+  <rect x="386" y="88" width="262" height="136" rx="26" fill="#eef7ff"/>
+  <rect x="414" y="116" width="112" height="12" rx="6" fill="#8ea6d9"/>
+  <rect x="414" y="146" width="176" height="16" rx="8" fill="#2ec4b6"/>
+  <rect x="414" y="178" width="136" height="10" rx="5" fill="#bcd0f5"/>
+  <rect x="96" y="252" width="552" height="82" rx="22" fill="#f4f7ff"/>
+  <rect x="126" y="278" width="116" height="14" rx="7" fill="#8ea6d9"/>
+  <rect x="126" y="304" width="224" height="14" rx="7" fill="#2ec4b6"/>
+  <rect x="386" y="278" width="180" height="14" rx="7" fill="#ff8fa3"/>
+  <rect x="96" y="358" width="168" height="82" rx="22" fill="#eef7ff"/>
+  <rect x="286" y="358" width="168" height="82" rx="22" fill="#eef7ff"/>
+  <rect x="476" y="358" width="172" height="82" rx="22" fill="#eef7ff"/>
+  <path d="M118 408h120" stroke="#2ec4b6" stroke-width="12" stroke-linecap="round"/>
+  <path d="M308 408h120" stroke="#ffd166" stroke-width="12" stroke-linecap="round"/>
+  <path d="M498 408h124" stroke="#ff8fa3" stroke-width="12" stroke-linecap="round"/>
+</svg>

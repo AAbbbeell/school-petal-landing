@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Exams and results</title>
+  <desc id="desc">Results screen showing subject scores, grade badge, and class performance trend chart.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffaf2"/>
+      <stop offset="100%" stop-color="#f1f7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="36" fill="url(#bg)"/>
+  <rect x="58" y="52" width="684" height="416" rx="30" fill="#ffffff" stroke="#ecedf4" stroke-width="1"/>
+
+  <!-- Left panel: Subject scores -->
+  <rect x="92" y="88" width="214" height="320" rx="26" fill="#12203f"/>
+  <text x="124" y="118" font-family="Arial, sans-serif" font-size="11" fill="#a9bbdf" font-weight="700">TERM 2 SCORES</text>
+
+  <!-- Subject rows -->
+  <text x="124" y="148" font-family="Arial, sans-serif" font-size="11" fill="#f5f7ff">Mathematics</text>
+  <rect x="124" y="154" width="118" height="6" rx="3" fill="#2a3f6a"/>
+  <rect x="124" y="154" width="100" height="6" rx="3" fill="#2ec4b6"/>
+  <text x="248" y="149" font-family="Arial, sans-serif" font-size="10" fill="#2ec4b6" text-anchor="end">85%</text>
+
+  <text x="124" y="184" font-family="Arial, sans-serif" font-size="11" fill="#f5f7ff">English Lang.</text>
+  <rect x="124" y="190" width="118" height="6" rx="3" fill="#2a3f6a"/>
+  <rect x="124" y="190" width="90" height="6" rx="3" fill="#ffd166"/>
+  <text x="248" y="185" font-family="Arial, sans-serif" font-size="10" fill="#ffd166" text-anchor="end">76%</text>
+
+  <text x="124" y="220" font-family="Arial, sans-serif" font-size="11" fill="#f5f7ff">Biology</text>
+  <rect x="124" y="226" width="118" height="6" rx="3" fill="#2a3f6a"/>
+  <rect x="124" y="226" width="80" height="6" rx="3" fill="#ff8fa3"/>
+  <text x="248" y="221" font-family="Arial, sans-serif" font-size="10" fill="#ff8fa3" text-anchor="end">68%</text>
+
+  <text x="124" y="256" font-family="Arial, sans-serif" font-size="11" fill="#f5f7ff">Physics</text>
+  <rect x="124" y="262" width="118" height="6" rx="3" fill="#2a3f6a"/>
+  <rect x="124" y="262" width="108" height="6" rx="3" fill="#8ea6d9"/>
+  <text x="248" y="257" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9" text-anchor="end">91%</text>
+
+  <text x="124" y="292" font-family="Arial, sans-serif" font-size="11" fill="#f5f7ff">Chemistry</text>
+  <rect x="124" y="298" width="118" height="6" rx="3" fill="#2a3f6a"/>
+  <rect x="124" y="298" width="96" height="6" rx="3" fill="#2ec4b6"/>
+  <text x="248" y="293" font-family="Arial, sans-serif" font-size="10" fill="#2ec4b6" text-anchor="end">81%</text>
+
+  <!-- Grade badge -->
+  <circle cx="202" cy="358" r="38" fill="#ff8fa3"/>
+  <text x="202" y="350" font-family="Georgia, serif" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">A+</text>
+  <text x="202" y="370" font-family="Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">Overall Grade</text>
+
+  <!-- Top right: Student summary -->
+  <rect x="334" y="88" width="340" height="138" rx="26" fill="#eef7ff"/>
+  <text x="364" y="118" font-family="Arial, sans-serif" font-size="11" fill="#8ea6d9">Student</text>
+  <text x="364" y="142" font-family="Arial, sans-serif" font-size="18" fill="#12203f" font-weight="700">Amara Okafor</text>
+  <text x="364" y="162" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">SS3 · Class 3A · Reg No. 2024-1047</text>
+  <rect x="364" y="174" width="60" height="20" rx="10" fill="#2ec4b6"/>
+  <text x="394" y="188" font-family="Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle">Passed</text>
+  <rect x="434" y="174" width="80" height="20" rx="10" fill="#ffd16633"/>
+  <text x="474" y="188" font-family="Arial, sans-serif" font-size="9" fill="#a07000" text-anchor="middle">Position: 4th</text>
+
+  <!-- Class performance trend chart -->
+  <rect x="334" y="248" width="340" height="160" rx="26" fill="#f4f7ff"/>
+  <text x="364" y="274" font-family="Arial, sans-serif" font-size="11" fill="#8ea6d9" font-weight="700">Class Average Trend</text>
+  <!-- Grid lines -->
+  <line x1="366" y1="290" x2="654" y2="290" stroke="#e0e8f4" stroke-width="1"/>
+  <line x1="366" y1="310" x2="654" y2="310" stroke="#e0e8f4" stroke-width="1"/>
+  <line x1="366" y1="330" x2="654" y2="330" stroke="#e0e8f4" stroke-width="1"/>
+  <!-- Trend line -->
+  <path d="M366 366 L404 324 L440 350 L488 286 L540 310 L594 248" fill="none" stroke="#12203f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="366" cy="366" r="5" fill="#2ec4b6"/>
+  <circle cx="404" cy="324" r="5" fill="#2ec4b6"/>
+  <circle cx="440" cy="350" r="5" fill="#2ec4b6"/>
+  <circle cx="488" cy="286" r="5" fill="#2ec4b6"/>
+  <circle cx="540" cy="310" r="5" fill="#2ec4b6"/>
+  <circle cx="594" cy="248" r="5" fill="#2ec4b6"/>
+  <!-- X labels -->
+  <text x="366" y="396" font-family="Arial, sans-serif" font-size="8" fill="#8ea6d9" text-anchor="middle">Jan</text>
+  <text x="404" y="396" font-family="Arial, sans-serif" font-size="8" fill="#8ea6d9" text-anchor="middle">Feb</text>
+  <text x="440" y="396" font-family="Arial, sans-serif" font-size="8" fill="#8ea6d9" text-anchor="middle">Mar</text>
+  <text x="488" y="396" font-family="Arial, sans-serif" font-size="8" fill="#8ea6d9" text-anchor="middle">Apr</text>
+  <text x="540" y="396" font-family="Arial, sans-serif" font-size="8" fill="#8ea6d9" text-anchor="middle">May</text>
+  <text x="594" y="396" font-family="Arial, sans-serif" font-size="8" fill="#8ea6d9" text-anchor="middle">Jun</text>
+</svg>

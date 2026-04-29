@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Student management</title>
+  <desc id="desc">Student profile dashboard with learner card, progress details, attendance summary, and next steps.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef8f4"/>
+      <stop offset="100%" stop-color="#eef7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="36" fill="url(#bg)"/>
+  <rect x="56" y="54" width="688" height="412" rx="30" fill="#ffffff" stroke="#e8ecf6" stroke-width="1"/>
+
+  <!-- Student avatar -->
+  <circle cx="166" cy="168" r="66" fill="#ffd6e7"/>
+  <circle cx="166" cy="154" r="28" fill="#12203f"/>
+  <path d="M122 232c12-28 34-42 44-42s32 14 44 42" fill="#12203f"/>
+  <!-- Name badge -->
+  <rect x="148" y="222" width="36" height="14" rx="7" fill="#2ec4b6"/>
+  <text x="166" y="233" font-family="Arial, sans-serif" font-size="8" fill="#ffffff" text-anchor="middle">JSS3</text>
+
+  <!-- Student details -->
+  <rect x="256" y="90" width="420" height="26" rx="13" fill="#eef3ff"/>
+  <text x="276" y="108" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">Student Profile · Active · Enrolled</text>
+  <text x="256" y="142" font-family="Arial, sans-serif" font-size="18" fill="#12203f" font-weight="700">Chukwuemeka Adaeze</text>
+  <text x="256" y="162" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">Student ID: STU-20240289 · JSS 3B · Admitted: Sep 2021</text>
+  <text x="256" y="180" font-family="Arial, sans-serif" font-size="11" fill="#2ec4b6">Guardian: Mrs. Adaeze Chukwu · 08071234567</text>
+
+  <!-- Academic & behaviour summary -->
+  <rect x="256" y="200" width="420" height="96" rx="24" fill="#f4f7ff"/>
+  <text x="284" y="228" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">Academic Standing</text>
+  <text x="284" y="252" font-family="Arial, sans-serif" font-size="13" fill="#ff8fa3" font-weight="700">Needs Improvement — Maths &amp; English flagged</text>
+  <text x="284" y="272" font-family="Arial, sans-serif" font-size="9" fill="#8ea6d9">Term avg: 61% · Target: 70% · Next review: 28 Jun</text>
+  <rect x="284" y="280" width="340" height="5" rx="2" fill="#fde0e8"/>
+  <rect x="284" y="280" width="206" height="5" rx="2" fill="#ff8fa3"/>
+
+  <!-- Stats cards -->
+  <rect x="256" y="320" width="196" height="86" rx="22" fill="#eef7ff"/>
+  <circle cx="302" cy="357" r="22" fill="#2ec4b6"/>
+  <text x="302" y="362" font-family="Arial, sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">94</text>
+  <text x="340" y="348" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">Attendance</text>
+  <text x="340" y="366" font-family="Arial, sans-serif" font-size="11" fill="#12203f" font-weight="700">94% (Term 2)</text>
+  <text x="340" y="384" font-family="Arial, sans-serif" font-size="9" fill="#a9bbdf">3 absences logged</text>
+
+  <rect x="470" y="320" width="206" height="86" rx="22" fill="#eef7ff"/>
+  <circle cx="516" cy="357" r="22" fill="#ffd166"/>
+  <text x="516" y="362" font-family="Arial, sans-serif" font-size="11" fill="#12203f" text-anchor="middle" font-weight="700">B</text>
+  <text x="554" y="348" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">Best Subject</text>
+  <text x="554" y="366" font-family="Arial, sans-serif" font-size="11" fill="#12203f" font-weight="700">Social Studies</text>
+  <text x="554" y="384" font-family="Arial, sans-serif" font-size="9" fill="#a9bbdf">Score: 79 / 100</text>
+</svg>

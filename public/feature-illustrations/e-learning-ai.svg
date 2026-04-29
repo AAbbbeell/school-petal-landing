@@ -1,30 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
-  <title id="title">E-learning and AI illustration</title>
-  <desc id="desc">A learning screen with a video lesson and AI tutor conversation bubbles.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f7f8ff"/>
-      <stop offset="100%" stop-color="#f1fbff"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="520" rx="36" fill="url(#bg)"/>
-  <rect x="56" y="54" width="688" height="412" rx="30" fill="#ffffff" stroke="#e7ecf7"/>
+  <title id="title">E-learning and AI tutor</title>
+  <desc id="desc">Learning screen with a video lesson on photosynthesis and an AI tutor conversation panel.</desc>
+  <rect width="800" height="520" rx="36" fill="#ffffff"/>
+  <rect x="56" y="54" width="688" height="412" rx="30" fill="#ffffff" stroke="#e7ecf7" stroke-width="1"/>
+
+  <!-- Video player -->
   <rect x="94" y="90" width="344" height="236" rx="28" fill="#12203f"/>
-  <circle cx="236" cy="208" r="58" fill="#ff8fa3" opacity="0.22"/>
-  <polygon points="220,176 220,240 276,208" fill="#ffffff"/>
-  <rect x="470" y="92" width="238" height="68" rx="22" fill="#eef7ff"/>
-  <rect x="496" y="118" width="112" height="12" rx="6" fill="#8ea6d9"/>
-  <rect x="470" y="176" width="238" height="68" rx="22" fill="#f4f7ff"/>
-  <rect x="496" y="202" width="160" height="12" rx="6" fill="#2ec4b6"/>
-  <rect x="470" y="260" width="238" height="68" rx="22" fill="#eef7ff"/>
-  <rect x="496" y="286" width="180" height="12" rx="6" fill="#ff8fa3"/>
+  <!-- Lesson title bar -->
+  <rect x="94" y="90" width="344" height="32" rx="28" fill="#1a2f55"/>
+  <rect x="94" y="108" width="344" height="14" fill="#1a2f55"/>
+  <text x="116" y="112" font-family="Arial, sans-serif" font-size="10" fill="#a9bbdf">Biology · Chapter 5</text>
+  <text x="370" y="112" font-family="Arial, sans-serif" font-size="10" fill="#a9bbdf" text-anchor="end">12:34 / 18:00</text>
+  <!-- Play button -->
+  <circle cx="236" cy="208" r="34" fill="#ff8fa3" opacity="0.25"/>
+  <circle cx="236" cy="208" r="22" fill="rgba(255,255,255,0.15)"/>
+  <polygon points="229,196 229,220 254,208" fill="#ffffff"/>
+  <!-- Progress bar -->
+  <rect x="114" y="300" width="304" height="5" rx="2" fill="#2a3f6a"/>
+  <rect x="114" y="300" width="120" height="5" rx="2" fill="#2ec4b6"/>
+  <circle cx="234" cy="302" r="5" fill="#2ec4b6"/>
+  <!-- Lesson label -->
+  <text x="266" y="207" font-family="Arial, sans-serif" font-size="12" fill="#f5f7ff" font-weight="700">Photosynthesis</text>
+  <text x="266" y="222" font-family="Arial, sans-serif" font-size="9" fill="#a9bbdf">Light reactions &amp; Calvin cycle</text>
+
+  <!-- AI Tutor chat panel -->
+  <!-- Message 1: User -->
+  <rect x="470" y="92" width="238" height="68" rx="18" fill="#eef7ff"/>
+  <text x="496" y="114" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9" font-weight="700">You</text>
+  <text x="496" y="130" font-family="Arial, sans-serif" font-size="11" fill="#12203f">What is the light-dependent</text>
+  <text x="496" y="146" font-family="Arial, sans-serif" font-size="11" fill="#12203f">reaction stage?</text>
+
+  <!-- Message 2: AI -->
+  <rect x="470" y="174" width="238" height="80" rx="18" fill="#f0fdf9"/>
+  <rect x="470" y="174" width="4" height="80" rx="2" fill="#2ec4b6"/>
+  <text x="484" y="194" font-family="Arial, sans-serif" font-size="10" fill="#2ec4b6" font-weight="700">AI Tutor ✦</text>
+  <text x="484" y="210" font-family="Arial, sans-serif" font-size="10" fill="#12203f">It occurs in the thylakoid</text>
+  <text x="484" y="224" font-family="Arial, sans-serif" font-size="10" fill="#12203f">membrane. Light splits water →</text>
+  <text x="484" y="238" font-family="Arial, sans-serif" font-size="10" fill="#12203f">O₂ released, ATP + NADPH made.</text>
+
+  <!-- Message 3: User -->
+  <rect x="470" y="268" width="238" height="56" rx="18" fill="#eef7ff"/>
+  <text x="496" y="288" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9" font-weight="700">You</text>
+  <text x="496" y="306" font-family="Arial, sans-serif" font-size="11" fill="#ff8fa3">Can you quiz me on this?</text>
+
+  <!-- Stats cards -->
   <rect x="94" y="346" width="210" height="88" rx="24" fill="#eef7ff"/>
-  <rect x="122" y="372" width="92" height="12" rx="6" fill="#8ea6d9"/>
-  <rect x="122" y="398" width="120" height="14" rx="7" fill="#2ec4b6"/>
+  <text x="122" y="372" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">Course Progress</text>
+  <text x="122" y="398" font-family="Arial, sans-serif" font-size="18" fill="#2ec4b6" font-weight="700">68%</text>
+  <rect x="122" y="406" width="140" height="6" rx="3" fill="#d4e8ff"/>
+  <rect x="122" y="406" width="95" height="6" rx="3" fill="#2ec4b6"/>
+
   <rect x="324" y="346" width="178" height="88" rx="24" fill="#f4f7ff"/>
-  <rect x="350" y="372" width="104" height="12" rx="6" fill="#8ea6d9"/>
-  <rect x="350" y="398" width="124" height="14" rx="7" fill="#ffd166"/>
+  <text x="350" y="372" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">Quiz Score</text>
+  <text x="350" y="398" font-family="Arial, sans-serif" font-size="18" fill="#ffd166" font-weight="700">84 / 100</text>
+  <text x="350" y="416" font-family="Arial, sans-serif" font-size="9" fill="#bcd0f5">Last attempt · 2h ago</text>
+
   <rect x="514" y="346" width="196" height="88" rx="24" fill="#eef7ff"/>
-  <rect x="540" y="372" width="88" height="12" rx="6" fill="#8ea6d9"/>
-  <rect x="540" y="398" width="132" height="14" rx="7" fill="#ff8fa3"/>
+  <text x="540" y="372" font-family="Arial, sans-serif" font-size="10" fill="#8ea6d9">AI Sessions</text>
+  <text x="540" y="398" font-family="Arial, sans-serif" font-size="18" fill="#ff8fa3" font-weight="700">12 chats</text>
+  <text x="540" y="416" font-family="Arial, sans-serif" font-size="9" fill="#bcd0f5">This month</text>
 </svg>
