@@ -57,4 +57,3 @@ export default function AiTutor() {
     </section>
   );
 }
-12344he
